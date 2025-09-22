@@ -1,0 +1,14 @@
+# Ignore Eclipse project files
+.metadata/
+.settings/
+bin/
+build/
+target/
+
+# Ignore IDE-specific files
+*.classpath
+*.project
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
