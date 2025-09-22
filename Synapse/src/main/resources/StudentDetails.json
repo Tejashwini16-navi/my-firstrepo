@@ -1,0 +1,19 @@
+
+  [
+{
+   "s1id":123,
+   "s1name":"Teju",
+   "s1per" :90.83
+},
+{
+	"s2id":321,
+	"s2name":"Rush",
+	"s2per":89.83
+},
+{
+	"s3id" :124,
+	"s3name" :"Poornima",
+	"s3per":88.83
+}
+
+   ]
